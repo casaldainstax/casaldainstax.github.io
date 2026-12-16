@@ -90,3 +90,11 @@ h1 em { font-style: italic; }
 @media (prefers-reduced-motion: reduce) {
   .js .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* Botão das redes: texto menor para caber numa linha no celular */
+.links a.social {
+  font-size: clamp(9.5px, 3vw, 13px);
+  letter-spacing: .06em;
+  padding-left: 12px; padding-right: 12px;
+  white-space: nowrap;
+}
