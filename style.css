@@ -54,8 +54,8 @@ h1 {
 }
 h1 em { font-style: italic; }
 .tag {
-  margin-top: 10px; font-size: 12px; letter-spacing: .28em;
-  text-transform: uppercase; color: var(--soft);
+  margin-top: 12px; font-family: 'Lora', serif; font-style: italic;
+  font-size: 16px; line-height: 1.4; color: var(--soft);
 }
 .divider { width: 40px; height: 1px; background: var(--ink); margin: 28px auto; opacity: .5; }
 
